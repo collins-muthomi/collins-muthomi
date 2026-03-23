@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋, I'm Collins Muthomi
 
-<!--
-**collins-muthomi/collins-muthomi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Information Technology Student  
+💻 Software & Web Developer  
+🚀 Passionate about building real-world projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- 💻 C, C++
+- 🌐 HTML, CSS, JavaScript
+- ⚛️ Learning React
+- 🗄️ Databases & Software Engineering
+
+---
+
+## 📌 What I'm Working On
+- Building real-world web applications  
+- Improving my problem-solving skills  
+- Learning modern frontend development (React)  
+
+---
+
+## 📈 Goals
+- Become a full-stack developer  
+- Contribute to open-source projects  
+- Build impactful software solutions  
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/collins-muthomi
+
+---
+
+⭐️ Always learning. Always building
